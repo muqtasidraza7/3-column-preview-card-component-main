@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | 3-column preview card component</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        color: white;
+        font-family: "Roboto";
+      }
+
+      .container {
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .card {
+        height: 55vh;
+        width: 15vw;
+        padding: 2em;
+      }
+
+      #sedans {
+        background-color: rgb(245, 162, 8);
+        border-radius: 10px 0 0 10px;
+      }
+
+      #suv {
+        background-color: rgb(58, 113, 113);
+      }
+
+      #Luxury {
+        background-color: rgb(11, 42, 11);
+        border-radius: 0 10px 10px 0;
+      }
+
+      h1 {
+        margin: 15px 0;
+        font-size: 24px;
+      }
+
+      p {
+        margin: 5px 0;
+        font-size: 15px;
+        font-weight: lighter;
+      }
+
+      button {
+        height: 45px;
+        width: 130px;
+        margin-top: 4em;
+        border-radius: 35px;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      /* Mobile Styles */
+      @media (max-width: 768px) {
+        .container {
+          flex-direction: column;
+          height: auto;
+          padding: 2em 0;
+        }
+        .card {
+          width: 90%;
+          height: auto;
+        }
+        #sedans {
+          border-radius: 10px 10px 0 0;
+        }
+        #Luxury {
+          border-radius: 0 0 10px 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div id="sedans" class="card">
+        <img src="images/icon-sedans.svg" alt="" srcset="" />
+        <h1>SEDANS</h1>
+        <p>
+          Choose a sedan for its affordability and excellent fuel economy.Ideal
+          for crusing in the city or on your next road trip
+        </p>
+        <button style="background-color: white; color: rgb(245, 162, 8)">
+          Learn more
+        </button>
+      </div>
+      <div id="suv" class="card">
+        <img src="images/icon-suvs.svg" alt="" srcset="" />
+        <h1>SUVS</h1>
+        <p>
+          Take an SUV for its spacious interior, power and versitality.Perfect
+          for your next family vacation and off-road adventures.
+        </p>
+        <button style="background-color: white; color: rgb(58, 113, 113)">
+          Learn more
+        </button>
+      </div>
+      <div id="Luxury" class="card">
+        <img src="images/icon-luxury.svg" alt="" srcset="" />
+        <h1>LUXURY</h1>
+        <p>
+          Cruise in the best car brands without the bloated prices.Enjoy the
+          enhanced comfort of a luxury rental.
+        </p>
+        <button style="background-color: white; color: rgb(11, 42, 11)">
+          Learn more
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
